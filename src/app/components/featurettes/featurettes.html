@@ -1,0 +1,35 @@
+<div class="container my-5">
+
+    @for (item of featurettes; track $index) {
+    <div class="row featurette align-items-center py-5 border-top">
+
+        @if (item.imageOnLeft) {
+        <!-- Imagen a la izquierda -->
+        <div class="col-md-5">
+            <img [src]="item.image" class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto"
+                alt="Imagen">
+        </div>
+        <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">
+                {{ item.title }} <span class="text-body-secondary">{{ item.subtitle }}</span>
+            </h2>
+            <p class="lead">{{ item.description }}</p>
+        </div>
+        } @else {
+        <!-- Imagen a la derecha -->
+        <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">
+                {{ item.title }} <span class="text-body-secondary">{{ item.subtitle }}</span>
+            </h2>
+            <p class="lead">{{ item.description }}</p>
+        </div>
+        <div class="col-md-5">
+            <img [src]="item.image" class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto"
+                alt="Imagen">
+        </div>
+        }
+
+    </div>
+    }
+
+</div>

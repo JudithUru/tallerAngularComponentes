@@ -1,11 +1,29 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { Navbar } from './components/navbar/navbar';
+import { CommonModule } from '@angular/common';
+import { Carrusel } from './components/carrusel/carrusel';
+import { Featurettes} from './components/featurettes/featurettes';
+import { CardsRow } from './components/cards-row/cards-row';
+
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  standalone: true,
+  imports: [
+    CommonModule,
+    RouterOutlet,
+    Navbar,
+    Carrusel,
+    Featurettes,
+    CardsRow
+  ],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
+
 export class App {
-  protected readonly title = signal('carrusel');
+  title = 'mi-proyecto';
 }
+
+

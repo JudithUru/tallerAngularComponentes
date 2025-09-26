@@ -1,0 +1,21 @@
+<div class="row text-center">
+    @for (card of cards; track $index) {
+    <div class="col-lg-4">
+        <!-- Imagen circular -->
+        <img [src]="card.image" [alt]="card.title" class="rounded-circle mb-3 shadow-sm" width="140" height="140">
+
+        <!-- Título -->
+        <h2 class="fw-normal">{{ card.title }}</h2>
+
+        <!-- Descripción -->
+        <p>{{ card.description }}</p>
+
+        <!-- Botón -->
+        <p>
+            <a class="btn btn-secondary" [href]="card.buttonLink">
+                {{ card.buttonText }}
+            </a>
+        </p>
+    </div>
+    }
+</div>
